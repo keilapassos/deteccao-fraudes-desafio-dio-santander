@@ -1,5 +1,3 @@
-# deteccao-fraudes-desafio-dio-santander
-
 # Detecção de Fraudes em Cartões de Crédito
 
 ## Sobre o projeto
